@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "718372890714",
+    "project_id": "ventanaiot-6b620",
+    "storage_bucket": "ventanaiot-6b620.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:718372890714:android:22ca81d6f75e4279cd1063",
+        "android_client_info": {
+          "package_name": "cl.inacap.ventanaiot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "718372890714-63vod7ihp2a9ori60n0u6qok1krkmfjn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "cl.inacap.ventanaiot",
+            "certificate_hash": "12e493af1faaaf8f12d84e6057f21bac1f765690"
+          }
+        },
+        {
+          "client_id": "718372890714-tia1gljssoeh6ra3bnb0j32ba9era1qp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbj_T_yDR1xAlIwvwdDVfEv8qmWhvubN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "718372890714-tia1gljssoeh6ra3bnb0j32ba9era1qp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

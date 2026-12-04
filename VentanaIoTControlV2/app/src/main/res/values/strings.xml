@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">VentanaIoTControl</string>
+
+    <!-- Auth Section -->
+    <string name="acc_sec_firebase_https">ACCESO SEGURO // FIREBASE + HTTPS</string>
+    <string name="title_ventana_automatica">Ventana Automática Inteligente</string>
+    <string name="subtitle_monitoreo_control">Monitoreo ambiental y control de motor en la nube</string>
+    <string name="label_correo_electronico">CORREO ELECTRÓNICO</string>
+    <string name="hint_correo">correo@ejemplo.com</string>
+    <string name="label_contrasena">CONTRASEÑA (MÍN. 6 CARACTERES)</string>
+    <string name="hint_contrasena">Ingrese su contraseña</string>
+    <string name="btn_iniciar_sesion">INICIAR SESIÓN</string>
+    <string name="btn_registrar">REGISTRAR</string>
+    <string name="label_or_google">— O VERIFICAR IDENTIDAD CON GOOGLE —</string>
+    <string name="btn_google_signin">G   VERIFICAR CON GOOGLE</string>
+
+    <!-- Dashboard Section -->
+    <string name="text_usuario_default">Firebase: usuario</string>
+    <string name="text_conexion_default">● Nube AWS + Firebase: Conectado</string>
+    <string name="btn_salir">SALIR</string>
+    <string name="title_telemetria">TELEMETRÍA AMBIENTAL</string>
+    <string name="label_temperatura">TEMPERATURA</string>
+    <string name="default_temp">-- °C</string>
+    <string name="label_humedad">HUMEDAD RELATIVA</string>
+    <string name="default_humedad">-- %</string>
+    <string name="text_sincronizando">Sincronizando datos con la nube&#8230;</string>
+
+    <!-- Motor & Limit Switches Control -->
+    <string name="title_control_ventana">CONTROL DE VENTANA (MOTOR DC)</string>
+    <string name="default_estado_ventana">Estado de Ventana: CERRADA</string>
+    <string name="default_limit_switches">Fin Carrera Apertura (LS1): NO\nFin Carrera Cierre (LS2): SÍ</string>
+    <string name="default_modo_actual">Modo: AUTO (Orden: CERRAR)</string>
+    <string name="btn_modo_auto">MODO AUTO</string>
+    <string name="btn_modo_manual">MODO MANUAL</string>
+    <string name="btn_abrir">ABRIR VENTANA</string>
+    <string name="btn_cerrar">CERRAR VENTANA</string>
+
+    <!-- Umbrales & Historial -->
+    <string name="title_umbrales">CONFIGURACIÓN DE UMBRALES</string>
+    <string name="label_umbral_temp">UMBRAL TEMP. (°C)</string>
+    <string name="hint_umbral_temp">26.0</string>
+    <string name="label_umbral_hum">UMBRAL HUM. (%)</string>
+    <string name="hint_umbral_hum">70.0</string>
+    <string name="btn_guardar_umbrales">GUARDAR UMBRALES</string>
+    <string name="title_historial">HISTORIAL DE LECTURAS</string>
+    <string name="default_historial">Cargando historial&#8230;</string>
+</resources>
